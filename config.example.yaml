@@ -1,0 +1,13 @@
+server:
+  rest_port: "8080"
+
+grpc:
+  port: "50051"
+
+mongodb:
+  uri: "mongodb://localhost:27017"
+  database: "notes_db"
+
+jwt:
+  secret: "replace-with-a-secure-secret"
+  expiry_hours: 24
